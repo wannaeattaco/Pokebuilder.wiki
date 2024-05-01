@@ -1,1 +1,1 @@
-# Editing UML Diagram and designs
+# UML Diagram and designs
